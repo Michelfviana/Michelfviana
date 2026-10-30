@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Michel Ferreira — Full Stack Software Engineer</title>
+  <desc id="desc">Dark terminal portfolio identity with green and cyan accents. PHP/Laravel, Python, APIs and integrations, cloud, and observability.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#22d3ee" stroke-opacity=".07"/></pattern>
+    <linearGradient id="accent"><stop stop-color="#00d084"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="12" fill="#080b10"/>
+  <rect width="1200" height="360" rx="12" fill="url(#grid)"/>
+  <rect x="24" y="24" width="1152" height="312" rx="8" fill="#0f1622" stroke="#22334d"/>
+  <path d="M32 24H1168Q1176 24 1176 32V66H24V32Q24 24 32 24" fill="#0d1117"/>
+  <path d="M24 66H1176" stroke="#22334d"/>
+  <circle cx="46" cy="45" r="5" fill="#ef4444"/><circle cx="66" cy="45" r="5" fill="#f59e0b"/><circle cx="86" cy="45" r="5" fill="#00d084"/>
+  <g font-family="'JetBrains Mono', Consolas, monospace">
+    <text x="112" y="50" font-size="13" fill="#94a3b8">michel@portfolio: ~/engineering</text>
+    <text x="64" y="111" font-size="15" fill="#00d084">$ whoami</text>
+    <text x="61" y="169" font-size="48" font-weight="700" fill="#e2e8f0">Michel Ferreira<tspan fill="#00d084">_</tspan></text>
+    <text x="64" y="207" font-size="22" fill="#22d3ee">&lt; Full Stack Software Engineer /&gt;</text>
+    <text x="64" y="252" font-size="16" fill="#94a3b8">PHP/Laravel · Python · APIs &amp; integrations</text>
+    <text x="64" y="279" font-size="16" fill="#94a3b8">Cloud · Automation · Observability</text>
+    <text x="1098" y="177" text-anchor="end" font-size="54" font-weight="700" fill="#00d084">[ MF ]</text>
+    <text x="1098" y="208" text-anchor="end" font-size="13" fill="#94a3b8">São Paulo · Brazil</text>
+  </g>
+  <rect x="64" y="306" width="1072" height="3" rx="1.5" fill="url(#accent)"/>
+</svg>
