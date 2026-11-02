@@ -2,9 +2,9 @@
 
 <img src="assets/profile-header.svg" width="100%" alt="Michel Ferreira — Full Stack Software Engineer. PHP/Laravel, Python, APIs and integrations, cloud, automation, and observability." />
 
-**4+ years building and integrating business systems**
+**Full Stack Software Engineer · PHP/Laravel · Systems Integration**
 
-Business systems, integrations, and software built for clarity, observability, and long-term maintainability.
+I turn business rules into software, connect systems, and automate operations.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-00d084?style=for-the-badge&logo=gnometerminal&logoColor=080b10)](https://michelfviana.github.io/portfolio/en.html)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-22d3ee?style=for-the-badge&logoColor=080b10)](https://www.linkedin.com/in/michel-ferreira-429b17225/)
@@ -16,37 +16,32 @@ Business systems, integrations, and software built for clarity, observability, a
 
 ## About me
 
-My core expertise is **PHP/Laravel, systems integration, and business automation**, supported by Python and JavaScript. I focus on understanding business rules and system dependencies to deliver software that is readable, observable, and maintainable.
+I'm **Michel Ferreira**, a software engineer focused on **PHP/Laravel, systems integration, and business automation**, with Python and JavaScript supporting my work across the stack.
 
-Currently at **Total Express through Leega Consultoria**, working on a nationwide logistics operation and a **tax calculation engine**.
+At **Total Express through Leega Consultoria**, I work on a nationwide logistics operation and a **tax calculation engine**: translating tax rules into application logic, connecting services, and investigating production behavior.
+
+My approach starts with understanding the business rules and system dependencies, then building software that is readable, traceable, and maintainable.
 
 ## Featured projects
 
-- **[SisExtens](https://github.com/Michelfviana/sisextens)** — Academic extension management for EEP/FUMEP, with certificate validation, hour tracking, automated tests, and VPS deployment.
+| Project | What it does |
+| --- | --- |
+| **[SisExtens](https://github.com/Michelfviana/sisextens)** | Manages academic extension activities for EEP/FUMEP, including certificate validation and hour tracking, with automated tests and VPS deployment.<br>**Python · Django · MariaDB · GitHub Actions** |
+| **[SecureChain Audit](https://github.com/Michelfviana/secure-chain-audit)** | Audits Debian systems with access control, integrity checks, encrypted backups, and a persistent blockchain ledger.<br>**Python · Bash · SHA-256 · AES-256** |
+| **[Magic Scanner](https://github.com/Michelfviana/magic-scanner)** | Recognizes Magic cards from images, retrieves metadata and prices, and keeps local history.<br>**Flutter · Riverpod · FastAPI · Gemini Vision** |
+| **[CryptoWatch](https://github.com/Michelfviana/crypto-watch)** | Displays live crypto prices, a heatmap, an order book, and charts, running entirely in the browser.<br>**JavaScript · Binance WebSocket · HTML/CSS** |
 
-  *Python · Django · MariaDB · GitHub Actions*
+<details>
+<summary><b>More projects</b></summary>
 
-- **[SecureChain Audit](https://github.com/Michelfviana/secure-chain-audit)** — Debian auditing with access control, integrity checks, encrypted backups, and a persistent blockchain ledger.
-
-  *Python · Bash · SHA-256 · AES-256*
-
-- **[Magic Scanner](https://github.com/Michelfviana/magic-scanner)** — Recognizes Magic cards from images, retrieves metadata and prices, and keeps local history.
-
-  *Flutter · Riverpod · FastAPI · Gemini Vision*
-
-- **[CryptoWatch](https://github.com/Michelfviana/crypto-watch)** — Real-time crypto prices, heatmap, order book, and charts, running entirely in the browser.
-
-  *JavaScript · Binance WebSocket · HTML/CSS*
-
-- **[PIC-1 — Vehicle Checklist](https://github.com/MoreiraLabs/PIC-1)** — Collaborative vehicle inspection app with authentication, form management, and a responsive interface.
-
+- **[PIC-1 — Vehicle Checklist](https://github.com/MoreiraLabs/PIC-1)** — Collaborative vehicle inspection app with authentication, form management, and a responsive interface.<br>
   *Node.js · Express · MariaDB · Docker*
-
-- **[Intelligent Agent](https://github.com/Michelfviana/intelligent-agent-project)** — Recommends activity locations using weather, time, and environment rules.
-
+- **[Intelligent Agent](https://github.com/Michelfviana/intelligent-agent-project)** — Recommends activity locations using weather, time, and environment rules.<br>
   *Python · PySWIP · SWI-Prolog*
 
-[More projects and labs →](https://michelfviana.github.io/portfolio/en.html#projects)
+</details>
+
+[Explore more projects and labs →](https://michelfviana.github.io/portfolio/en.html#projects)
 
 ## Core stack
 
@@ -54,18 +49,21 @@ Currently at **Total Express through Leega Consultoria**, working on a nationwid
 ![Laravel](https://img.shields.io/badge/Laravel-0f1622?style=flat-square&logo=laravel&logoColor=00d084)
 ![Python](https://img.shields.io/badge/Python-0f1622?style=flat-square&logo=python&logoColor=00d084)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0f1622?style=flat-square&logo=javascript&logoColor=22d3ee)
-![AWS](https://img.shields.io/badge/AWS-0f1622?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzIyZDNlZSIgZD0iTTE5IDEwYTcgNyAwIDAgMC0xMy43LTEuOUE1IDUgMCAwIDAgNiAxOGgxM2E0IDQgMCAwIDAgMC04WiIvPjwvc3ZnPg==&logoColor=22d3ee)
+![AWS](https://img.shields.io/badge/AWS-0f1622?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzIyZDNlZSIgZD0iTTE5IDEwYTcgNyAwIDAgMC0xMy43LTEuOUE1IDUgMCAwIDAgNiAxOGgxM2E0IDQgMCAwIDAgMC04WiIvPjwvc3ZnPg%3D%3D&logoColor=22d3ee)
 ![Docker](https://img.shields.io/badge/Docker-0f1622?style=flat-square&logo=docker&logoColor=22d3ee)
 ![Linux](https://img.shields.io/badge/Linux-0f1622?style=flat-square&logo=linux&logoColor=22d3ee)
 ![SQL](https://img.shields.io/badge/SQL-0f1622?style=flat-square&logo=mysql&logoColor=f59e0b)
 ![Datadog](https://img.shields.io/badge/Datadog-0f1622?style=flat-square&logo=datadog&logoColor=a78bfa)
 
-**Integrations:** REST/SOAP, payloads, mappings, contracts, and XML/CST.<br>
-**Automation and operations:** Artisan Commands, Laravel Scheduler, Jenkins, Datadog, and Kibana.
+| Area | Tools and practices |
+| --- | --- |
+| Backend and integrations | PHP/Laravel, Python, REST/SOAP APIs, payload mapping, contracts, XML/CST |
+| Automation | Artisan Commands, Laravel Scheduler, Jenkins |
+| Infrastructure and observability | AWS, Docker, Linux, SQL, Datadog, Kibana |
 
-I also use **OpenAI Codex, Claude, and Gemini** for implementation, refactoring, debugging, tests, and documentation, with technical review and responsibility for the results.
+I use **OpenAI Codex, Claude, and Gemini** to support implementation, refactoring, debugging, testing, and documentation. I review the output and take responsibility for the code I ship.
 
-## Current work
+## Experience
 
 **Software Engineer · Leega Consultoria → Total Express**<br>
 Oct 2025 – Present · Remote
@@ -95,7 +93,7 @@ Oct 2025 – Present · Remote
 
 </details>
 
-## Learning and community
+## Education and community
 
 **B.Sc. in Computer Science · EEP** — expected Jun 2027.<br>
 **Languages:** Native Portuguese · Fluent English.<br>
