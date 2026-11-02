@@ -54,7 +54,7 @@ Currently at **Total Express through Leega Consultoria**, working on a nationwid
 ![Laravel](https://img.shields.io/badge/Laravel-0f1622?style=flat-square&logo=laravel&logoColor=00d084)
 ![Python](https://img.shields.io/badge/Python-0f1622?style=flat-square&logo=python&logoColor=00d084)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0f1622?style=flat-square&logo=javascript&logoColor=22d3ee)
-![AWS](https://img.shields.io/badge/AWS-0f1622?style=flat-square&logoColor=22d3ee)
+![AWS](https://img.shields.io/badge/AWS-0f1622?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzIyZDNlZSIgZD0iTTE5IDEwYTcgNyAwIDAgMC0xMy43LTEuOUE1IDUgMCAwIDAgNiAxOGgxM2E0IDQgMCAwIDAgMC04WiIvPjwvc3ZnPg==&logoColor=22d3ee)
 ![Docker](https://img.shields.io/badge/Docker-0f1622?style=flat-square&logo=docker&logoColor=22d3ee)
 ![Linux](https://img.shields.io/badge/Linux-0f1622?style=flat-square&logo=linux&logoColor=22d3ee)
 ![SQL](https://img.shields.io/badge/SQL-0f1622?style=flat-square&logo=mysql&logoColor=f59e0b)
