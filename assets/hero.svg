@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="t d">
+<title id="t">Michel Ferreira, Full Stack Software Engineer</title>
+<desc id="d">Terminal window introducing Michel Ferreira, next to a diagram connecting rules, APIs, data and operations.</desc>
+<style>
+.p{animation:flow 2.8s linear infinite}
+.l{animation:up .6s ease-out both}
+.c{animation:blink 1.1s steps(1) infinite}
+.h{animation:halo 4s ease-in-out infinite;transform-origin:716px 190px}
+@keyframes flow{from{stroke-dashoffset:10}to{stroke-dashoffset:-100}}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:0}}
+@keyframes halo{50%{transform:scale(1.18);opacity:.1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#22d3ee" stroke-opacity=".06"/></pattern>
+<linearGradient id="a"><stop stop-color="#00d084"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="898" height="378" rx="14" fill="#080b10" stroke="#22334d"/>
+<rect x="1" y="1" width="898" height="378" rx="14" fill="url(#g)"/>
+<path d="M1 44V15Q1 1 15 1H885Q899 1 899 15V44Z" fill="#0f1622"/><path d="M1 44H899" stroke="#22334d"/>
+<circle cx="26" cy="23" r="6" fill="#ef4444"/><circle cx="47" cy="23" r="6" fill="#f59e0b"/><circle cx="68" cy="23" r="6" fill="#00d084"/>
+<g font-family="'JetBrains Mono','SFMono-Regular',Consolas,'DejaVu Sans Mono',monospace">
+<text x="92" y="28" font-size="14" fill="#94a3b8">michel@sao-paulo: ~</text>
+<g class="l"><text x="40" y="96" font-size="17" fill="#00d084">$ whoami</text></g>
+<g class="l" style="animation-delay:.25s"><text x="38" y="152" font-size="50" font-weight="700" fill="#f1f5f9">Michel Ferreira</text></g>
+<g class="l" style="animation-delay:.45s"><text x="40" y="188" font-size="21" fill="#22d3ee">Full Stack Software Engineer</text></g>
+<g class="l" style="animation-delay:.75s"><text x="40" y="244" font-size="17" fill="#00d084">$ cat what-i-do.txt</text></g>
+<g class="l" style="animation-delay:1s"><text x="40" y="276" font-size="17" fill="#cbd5e1">Turn business rules into software,</text><text x="40" y="302" font-size="17" fill="#cbd5e1">connect systems, automate the rest.</text></g>
+<g class="l" style="animation-delay:1.25s"><text x="40" y="344" font-size="17" fill="#00d084">$ <tspan class="c" fill="#f1f5f9">█</tspan></text></g>
+<path d="M612 104L716 190" stroke="#22334d" stroke-width="2"/><path class="p" style="animation-delay:-0.0s" d="M612 104L716 190" stroke="#00d084" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="10 110"/><path d="M820 104L716 190" stroke="#22334d" stroke-width="2"/><path class="p" style="animation-delay:-0.7s" d="M820 104L716 190" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="10 110"/><path d="M612 276L716 190" stroke="#22334d" stroke-width="2"/><path class="p" style="animation-delay:-1.4s" d="M612 276L716 190" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="10 110"/><path d="M820 276L716 190" stroke="#22334d" stroke-width="2"/><path class="p" style="animation-delay:-2.0999999999999996s" d="M820 276L716 190" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="10 110"/>
+<circle class="h" cx="716" cy="190" r="50" fill="#00d084" opacity=".22"/>
+<circle cx="716" cy="190" r="42" fill="#080b10" stroke="url(#a)" stroke-width="3"/>
+<text x="716" y="199" text-anchor="middle" font-size="26" font-weight="700" fill="#f1f5f9">MF</text>
+<circle cx="612" cy="104" r="31" fill="#0f1622" stroke="#00d084" stroke-width="2"/><text x="612" y="109" text-anchor="middle" font-size="15" fill="#00d084">rules</text><circle cx="820" cy="104" r="31" fill="#0f1622" stroke="#22d3ee" stroke-width="2"/><text x="820" y="109" text-anchor="middle" font-size="15" fill="#22d3ee">APIs</text><circle cx="612" cy="276" r="31" fill="#0f1622" stroke="#f59e0b" stroke-width="2"/><text x="612" y="281" text-anchor="middle" font-size="15" fill="#f59e0b">data</text><circle cx="820" cy="276" r="31" fill="#0f1622" stroke="#a78bfa" stroke-width="2"/><text x="820" y="281" text-anchor="middle" font-size="15" fill="#a78bfa">ops</text>
+</g></svg>
