@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="assets/profile-header.svg" width="100%" alt="Michel Ferreira — Full Stack Software Engineer. PHP/Laravel, Python, APIs and integrations, cloud, automation, and observability." />
+<img src="assets/profile-header.svg" width="100%" alt="Michel Ferreira — Full Stack Software Engineer. PHP/Laravel, Python, APIs and integrations, cloud, automation, observability, and AI agents." />
 
-**Full Stack Software Engineer · PHP/Laravel · Systems Integration**
-
-I turn business rules into software, connect systems, and automate operations.
+**I turn business rules into software, connect systems, and automate operations.**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-00d084?style=for-the-badge&logo=gnometerminal&logoColor=080b10)](https://michelfviana.github.io/portfolio/en.html)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-22d3ee?style=for-the-badge&logoColor=080b10)](https://www.linkedin.com/in/michel-ferreira-429b17225/)
@@ -16,25 +14,36 @@ I turn business rules into software, connect systems, and automate operations.
 
 ## About me
 
-I'm **Michel Ferreira**, a software engineer focused on **PHP/Laravel, systems integration, and business automation**, with Python and JavaScript supporting my work across the stack.
+I'm a full stack software engineer with **4+ years in software**, focused on **PHP/Laravel, systems integration, and automation**, also working with Python and JavaScript.
 
-At **Total Express through Leega Consultoria**, I work on a nationwide logistics operation and a **tax calculation engine**: translating tax rules into application logic, connecting services, and investigating production behavior.
+- **Now:** at **Total Express through Leega Consultoria**, I develop a **tax calculation engine** on AWS for a nationwide logistics operation.
+- **How I work:** I start with the business rules and system dependencies, then build software that is readable, traceable, and maintainable.
+- **With AI agents:** I plan the work, coordinate agents in parallel, review what they deliver, and take responsibility for what ships.
 
-My approach starts with understanding the business rules and system dependencies, then building software that is readable, traceable, and maintainable.
+## Spotlight: Review Crew
 
-## Featured projects
+<a href="https://github.com/Michelfviana/review-crew"><img src="https://raw.githubusercontent.com/Michelfviana/review-crew/main/docs/screenshots/report.png" width="100%" alt="Review Crew report with code review findings ranked by severity" /></a>
+
+**[Review Crew](https://github.com/Michelfviana/review-crew)** is a crew of AI agents that reviews code. A planner picks the specialists, they analyze the diff in parallel, and a reviewer merges everything into one report ranked by severity.
+
+- **First complete version in 54 minutes**, orchestrating Claude and Codex. The [build log](https://github.com/Michelfviana/review-crew/blob/main/docs/build-log.md) records each step, mistakes included.
+- **217 automated tests** and security scans, with a cross-model code review.
+- **Ruby on Rails 8 · PostgreSQL · Hotwire · Solid Queue · Ollama/Anthropic**
+
+## More featured projects
 
 | Project | What it does |
 | --- | --- |
-| **[Review Crew](https://github.com/Michelfviana/review-crew)** | Reviews code with a crew of AI agents: a planner, parallel specialists, and a reviewer produce one report ranked by severity, live in the browser. First complete version built in 54 minutes by orchestrating Claude and Codex.<br>**Ruby on Rails · PostgreSQL · Hotwire · Ollama/Anthropic** |
 | **[SisExtens](https://github.com/Michelfviana/sisextens)** | Manages academic extension activities for EEP/FUMEP, including certificate validation and hour tracking, with automated tests and VPS deployment.<br>**Python · Django · MariaDB · GitHub Actions** |
 | **[SecureChain Audit](https://github.com/Michelfviana/secure-chain-audit)** | Audits Debian systems with access control, integrity checks, encrypted backups, and a persistent blockchain ledger.<br>**Python · Bash · SHA-256 · AES-256** |
-| **[Magic Scanner](https://github.com/Michelfviana/magic-scanner)** | Recognizes Magic cards from images, retrieves metadata and prices, and keeps local history.<br>**Flutter · Riverpod · FastAPI · Gemini Vision** |
+| **[Magic Scanner](https://github.com/Michelfviana/magic-scanner)** | Team project that recognizes Magic cards from images, retrieves metadata and prices, and keeps local history.<br>**Flutter · Riverpod · FastAPI · Gemini Vision** |
 | **[CryptoWatch](https://github.com/Michelfviana/crypto-watch)** | Displays live crypto prices, a heatmap, an order book, and charts, running entirely in the browser.<br>**JavaScript · Binance WebSocket · HTML/CSS** |
 
 <details>
-<summary><b>More projects</b></summary>
+<summary><b>Other projects</b></summary>
 
+- **[Chalkmap](https://github.com/Michelfviana/chalkmap)** — Interactive chalkboard for presenting mind maps step by step, with freehand drawing. [Open it](https://michelfviana.github.io/chalkmap/).<br>
+  *Next.js · TypeScript · React Flow · Rough.js*
 - **[PIC-1 — Vehicle Checklist](https://github.com/MoreiraLabs/PIC-1)** — Collaborative vehicle inspection app with authentication, form management, and a responsive interface.<br>
   *Node.js · Express · MariaDB · Docker*
 - **[Intelligent Agent](https://github.com/Michelfviana/intelligent-agent-project)** — Recommends activity locations using weather, time, and environment rules.<br>
@@ -61,8 +70,8 @@ My approach starts with understanding the business rules and system dependencies
 | Backend and integrations | PHP/Laravel, Python, REST/SOAP APIs, payload mapping, contracts, XML/CST |
 | Automation | Artisan Commands, Laravel Scheduler, Jenkins |
 | Infrastructure and observability | AWS, Docker, Linux, SQL, Datadog, Kibana |
-
-I use **OpenAI Codex, Claude, and Gemini** to support implementation, refactoring, debugging, testing, and documentation. I review the output and take responsibility for the code I ship.
+| AI-assisted engineering | Claude, OpenAI Codex, Gemini, parallel agent workflows, cross-model review |
+| Used in projects | Ruby on Rails, Django, FastAPI, Flutter, PostgreSQL, MariaDB, GitHub Actions |
 
 ## Experience
 
