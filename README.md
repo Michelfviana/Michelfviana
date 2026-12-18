@@ -8,8 +8,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-22d3ee?style=for-the-badge&logoColor=080b10)](https://www.linkedin.com/in/michel-ferreira-429b17225/)
 [![Email](https://img.shields.io/badge/Email_me-a78bfa?style=for-the-badge&logo=protonmail&logoColor=080b10)](mailto:michel.fvc@proton.me)
 
-[🇧🇷 Portfólio em português](https://michelfviana.github.io/portfolio/)
-
 </div>
 
 ## 👋 Hi, I'm Michel
