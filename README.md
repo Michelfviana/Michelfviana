@@ -26,6 +26,7 @@ My approach starts with understanding the business rules and system dependencies
 
 | Project | What it does |
 | --- | --- |
+| **[Review Crew](https://github.com/Michelfviana/review-crew)** | Reviews code with a crew of AI agents: a planner, parallel specialists, and a reviewer produce one report ranked by severity, live in the browser. First complete version built in 54 minutes by orchestrating Claude and Codex.<br>**Ruby on Rails · PostgreSQL · Hotwire · Ollama/Anthropic** |
 | **[SisExtens](https://github.com/Michelfviana/sisextens)** | Manages academic extension activities for EEP/FUMEP, including certificate validation and hour tracking, with automated tests and VPS deployment.<br>**Python · Django · MariaDB · GitHub Actions** |
 | **[SecureChain Audit](https://github.com/Michelfviana/secure-chain-audit)** | Audits Debian systems with access control, integrity checks, encrypted backups, and a persistent blockchain ledger.<br>**Python · Bash · SHA-256 · AES-256** |
 | **[Magic Scanner](https://github.com/Michelfviana/magic-scanner)** | Recognizes Magic cards from images, retrieves metadata and prices, and keeps local history.<br>**Flutter · Riverpod · FastAPI · Gemini Vision** |
